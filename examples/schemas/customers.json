@@ -1,0 +1,20 @@
+{
+  "name": "customers",
+  "rows": 500,
+  "context": {
+    "country": [["it", 0.4], ["uk", 0.3], ["de", 0.3]],
+    "company": "shopco"
+  },
+  "columns": [
+    {"type": "progressive", "entity": "customer_id", "name": "customer_id", "index_start": 10000},
+    {"type": "context", "entity": "country", "name": "country"},
+    {"type": "choice_stat", "name": "gender", "range": [["M", 0.48], ["F", 0.52]]},
+    {"type": "choice", "entity": "name", "name": "name"},
+    {"type": "choice", "entity": "surname", "name": "surname"},
+    {"type": "function", "entity": "email", "name": "email"},
+    {"type": "choice", "entity": "city", "name": "city"},
+    {"type": "rand_date", "name": "signup_date", "range": ["2023-01-01", "2025-12-31"]},
+    {"type": "choice_stat", "name": "tier", "range": [["free", 0.7], ["plus", 0.25], ["pro", 0.05]]},
+    {"type": "normal", "name": "lifetime_value", "mean": 180, "std": 90, "clip": [0, 2000]}
+  ]
+}

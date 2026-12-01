@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetico"
+version = "2.0.0"
+description = "Synthetic tabular data from rules, learned generative models, or plain-English prompts"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Marco Visibelli" }]
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+synthetico = "synthetico.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/marcovisibelli/synthetico"
+
+[tool.setuptools]
+packages = ["synthetico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

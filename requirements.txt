@@ -1,4 +1,5 @@
-pandas
-numpy
-tqdm
-
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+# optional, for `synthetico design`:
+# anthropic
